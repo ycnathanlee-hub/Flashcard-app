@@ -2,7 +2,7 @@
 
 ### Video Demo
 
-[Watch my project demonstration]https://youtu.be/-I9heY1jMb8?si=IxvHGeEwFSM9I1QH
+[Watch my project demonstration](https://youtu.be/-I9heY1jMb8?si=IxvHGeEwFSM9I1QH)
 
 ## Description
 
